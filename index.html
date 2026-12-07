@@ -2,215 +2,168 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090b12">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#11152f">
 
-<title>GAUTAM KUMAR JHA (LEARNERS)</title>
+<title>GAUTAM KUMAR JHA LEARNERS</title>
 
 <style>
-:root{
- --bg:#090b12;
- --green:#00ed42;
- --light:#a6ffb5;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-*{box-sizing:border-box}
-body{
- margin:0;
- min-height:100vh;
- display:grid;
- place-items:center;
- padding:24px 15px;
- background:radial-gradient(ellipse at 50% 0%,#087d2b33,transparent 45%),#090b12;
- color:#f7f7fb;
- font-family:Arial,sans-serif;
+
+:root {
+    --accent: #60a5fa;
+    --accent2: #a78bfa;
+    --text: #ffffff;
+    --muted: #c7cce8;
 }
-.card{
- width:min(100%,460px);
- padding:24px;
- border-radius:26px;
- text-align:center;
- background:linear-gradient(160deg,#1d202c,#0d0f17);
- border:1px solid #00ed4266;
- box-shadow:0 26px 80px #0009;
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 12% 12%, rgba(96,165,250,.25), transparent 32%),
+        radial-gradient(circle at 92% 85%, rgba(167,139,250,.25), transparent 32%),
+        linear-gradient(145deg,#080d25,#11152f 55%,#241447);
 }
-.logo-wrap{
- max-width:310px;
- margin:0 auto 22px;
- padding:5px;
- border-radius:50%;
- background:linear-gradient(135deg,#00ed42,#006b21);
- box-shadow:0 12px 34px #00ed4240;
+
+.container {
+    max-width: 440px;
+    width: 100%;
+    text-align: center;
+    padding: 32px 22px;
+    border-radius: 30px;
+    border: 1px solid rgba(167,139,250,.4);
+    background: linear-gradient(145deg,rgba(27,39,79,.97),rgba(19,16,48,.98));
+    box-shadow: 0 30px 90px rgba(0,0,0,.6),
+                0 0 40px rgba(96,165,250,.15);
+    animation: cardIn .7s ease both;
 }
-.logo{
- display:block;
- width:100%;
- height:auto;
- border-radius:50%;
+
+@keyframes cardIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
 }
-.tag{
- display:inline-block;
- padding:7px 13px;
- border-radius:99px;
- color:var(--light);
- background:#00ed421a;
- border:1px solid #00ed4266;
- font-size:11px;
- font-weight:800;
- letter-spacing:.12em;
- text-transform:uppercase;
+
+.badge {
+    display: inline-block;
+    padding: 9px 17px;
+    margin-bottom: 22px;
+    border-radius: 999px;
+    color: #dbeafe;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background: rgba(96,165,250,.12);
+    border: 1px solid rgba(167,139,250,.4);
 }
-h1{
- margin:16px 0 10px;
- font-size:clamp(25px,7vw,34px);
- line-height:1.15;
+
+.icon {
+    width: 118px;
+    height: 118px;
+    margin: 5px auto 22px;
+    border-radius: 50%;
+    border: 4px solid var(--accent);
+    outline: 4px solid rgba(167,139,250,.2);
+    box-shadow: 0 0 35px rgba(96,165,250,.35);
+    overflow: hidden;
+    animation: float 3s ease-in-out infinite;
 }
-h1 span{color:var(--green)}
-.intro{
- max-width:340px;
- margin:auto;
- color:#b5b8c5;
- font-size:15px;
- line-height:1.65;
+
+.icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
 }
-.points{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:9px;
- margin:25px 0;
+
+@keyframes float {
+    50% { transform: translateY(-7px); }
 }
-.point{
- min-height:72px;
- display:grid;
- align-content:center;
- gap:5px;
- padding:10px 5px;
- border-radius:13px;
- background:#ffffff0b;
- border:1px solid #ffffff14;
+
+h1 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    color: #ffffff;
 }
-.point strong{
- font-size:12px;
- color:var(--light);
+
+.description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
 }
-.point small{
- font-size:10px;
- color:#9da2b2;
+
+.telegram-btn {
+    display: block;
+    width: 100%;
+    padding: 17px 15px;
+    border-radius: 15px;
+    background: linear-gradient(100deg,#2563eb,#9333ea);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 10px 30px rgba(96,165,250,.25);
+    transition: .3s;
 }
-.timer{
- margin:20px 0;
- color:#c6cbd5;
- font-size:14px;
+
+.telegram-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(147,51,234,.35);
 }
-#count{
- display:block;
- margin-top:8px;
- color:var(--green);
- font-size:34px;
- font-weight:900;
-}
-.join{
- display:flex;
- align-items:center;
- justify-content:center;
- gap:10px;
- width:100%;
- min-height:56px;
- padding:15px 18px;
- border-radius:15px;
- background:linear-gradient(135deg,#a6ffb5,#00d83a);
- color:#07140a;
- text-decoration:none;
- font-size:16px;
- font-weight:900;
- box-shadow:0 12px 30px #00ed4238;
- transition:.18s;
-}
-.join:hover{
- transform:translateY(-2px);
- filter:brightness(1.06);
-}
-.join:focus-visible{
- outline:3px solid white;
- outline-offset:4px;
-}
-.note{
- margin:16px 0 0;
- color:#858b9c;
- font-size:11px;
- line-height:1.5;
-}
-footer{
- margin-top:24px;
- color:#707688;
- font-size:10px;
- letter-spacing:.08em;
-}
-@media(max-width:360px){
- .card{padding:18px 15px 24px}
- .points{gap:6px}
+
+.footer {
+    margin-top: 23px;
+    font-size: 11px;
+    color: #a5afd5;
+    letter-spacing: 1px;
 }
 </style>
 </head>
 
 <body>
 
-<main class="card">
+<div class="container">
 
-  <div class="logo-wrap">
-    <img class="logo"
-         id="brandLogo"
-         alt="Stock Learners Gautam Kumar Jha">
-  </div>
+    <div class="badge">WELCOME TO OUR COMMUNITY</div>
 
-  <div class="tag">WELCOME TO OUR OFFICIAL CHANNEL</div>
-
-  <h1>
-    GAUTAM KUMAR JHA
-    <span>(LEARNERS) 🔵</span>
-  </h1>
-
-  <p class="intro">
-    Welcome to Stock Learners.
-    Learn | Trade | Grow
-  </p>
-
-  <div class="points">
-    <div class="point">
-      <strong>LEARN</strong>
-      <small>Market Knowledge</small>
+    <div class="icon">
+        <!-- Apne logo ki image ka URL yahan lagayein -->
+        <img src="YOUR_LOGO_URL_HERE" alt="Gautam Kumar Jha Logo">
     </div>
-    <div class="point">
-      <strong>TRADE</strong>
-      <small>Trading Education</small>
+
+    <h1>GAUTAM KUMAR JHA LEARNERS</h1>
+
+    <p class="description">
+        Welcome to our learning community.
+        Join our official Telegram channel for
+        educational updates and learning resources.
+    </p>
+
+    <a class="telegram-btn"
+       href="https://t.me/+uY5kAop4MPY4NzA9"
+       target="_blank"
+       rel="noopener noreferrer">
+       ✈️ JOIN TELEGRAM CHANNEL
+    </a>
+
+    <div class="footer">
+        GAUTAM KUMAR JHA LEARNERS
     </div>
-    <div class="point">
-      <strong>GROW</strong>
-      <small>Learn & Improve</small>
-    </div>
-  </div>
 
-  <div class="timer">
-    Opening Telegram automatically in
-    <span id="count">5</span>
-    <span>seconds</span>
-  </div>
+</div>
 
-  <a class="join"
-     id="joinButton"
-     href="https://t.me/+uY5kAop4MPY4NzA9">
-     ✈️ JOIN TELEGRAM NOW
-  </a>
-
-  <p class="note">
-    If Telegram does not open automatically,
-    please click the Join Telegram button above.
-  </p>
-
-  <footer>
-    GAUTAM KUMAR JHA · STOCK LEARNERS
-  </footer>
-
-</main>
-
-<script>
-/* ORIGINAL LOGO EMBEDDED B…
+</body>
+</html>
